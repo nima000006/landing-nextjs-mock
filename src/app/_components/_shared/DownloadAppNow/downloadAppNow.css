@@ -1,0 +1,19 @@
+.download-app-now-container {
+  .ant-btn-variant-solid {
+    background: #000 !important;
+  }
+
+  .ant-btn:hover .ant-btn-icon svg {
+    fill: #fff !important;
+  }
+}
+
+.dark .download-app-now-container {
+  .ant-btn-variant-solid {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .ant-btn:hover .ant-btn-icon svg {
+    fill: #fff !important;
+  }
+}

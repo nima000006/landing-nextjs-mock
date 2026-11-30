@@ -1,0 +1,5 @@
+.educational-video-section-container {
+  .ant-btn-icon > svg {
+    vertical-align: -0.5rem !important;
+  }
+}

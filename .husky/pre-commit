@@ -1,0 +1,5 @@
+# Run lint-staged first
+ npx lint-staged
+
+# Run build
+npm run build

@@ -1,0 +1,7 @@
+export type MODULE_TYPES = {
+  FOOD: 4;
+  INSURANCE: 5;
+  ROOM: 3;
+  CONSULTANT: 1;
+  STUDENT_CARD: 2;
+};

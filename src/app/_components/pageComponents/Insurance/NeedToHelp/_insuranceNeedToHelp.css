@@ -1,0 +1,8 @@
+.insurance-need-to-help-section-container {
+  .ant-form-item {
+    margin-bottom: 0;
+  }
+  .ant-btn-variant-solid {
+    background-color: var(--polar-green-200);
+  }
+}

@@ -1,0 +1,15 @@
+.navigation-links-container {
+  .ant-form-item-control-input {
+    min-height: 0 !important;
+  }
+}
+
+.dropdown-trigger-text {
+  font-size: 12px;
+}
+
+@media (min-width: 975px) {
+  .dropdown-trigger-text {
+    font-size: 16px;
+  }
+}

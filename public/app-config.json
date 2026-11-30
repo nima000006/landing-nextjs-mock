@@ -1,0 +1,13 @@
+{
+  "android": {
+    "version": "1.0.0",
+    "filename": "daneshjouyar-v1.0.0.apk",
+    "path": "/downloads/android/daneshjouyar-v1.0.0.apk",
+    "size": "50MB",
+    "lastUpdated": "2024-01-01T00:00:00Z"
+  },
+  "ios": {
+    "url": "http://app.example.com",
+    "lastUpdated": "2024-01-01T00:00:00Z"
+  }
+}

@@ -1,0 +1,14 @@
+/* For Chrome, Safari, and Opera */
+.carousel-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* For IE and Edge */
+.carousel-scroll {
+  -ms-overflow-style: none;
+}
+
+/* For Firefox */
+.carousel-scroll {
+  scrollbar-width: none;
+}
