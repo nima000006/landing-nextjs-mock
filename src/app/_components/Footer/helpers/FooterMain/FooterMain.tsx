@@ -84,7 +84,7 @@ const FooterMain = () => {
                 </div>
                 <ul className="flex flex-col gap-3 text-sm">
                   <li>
-                    <Link href="#faq" className={`text-sm ${textColorClass}`}>
+                    <Link href="/#faq" className={`text-sm ${textColorClass}`}>
                       {t("frequently_asked_questions")}
                     </Link>
                   </li>
@@ -92,7 +92,7 @@ const FooterMain = () => {
               </div>
 
               {/* CONTACT US */}
-              <div className="relative flex min-w-0 flex-col gap-3">
+              {process.env.NEXT_PUBLIC_API_URL && <div className="relative flex min-w-0 flex-col gap-3">
                 <div className="flex items-center justify-center py-2">
                   <div className={`mx-2 h-px flex-1 ${dividerClass}`}></div>
                   <h3
@@ -120,7 +120,7 @@ const FooterMain = () => {
                     </a>
                   </li>
                 </ul>
-              </div>
+              </div>}
             </div>
 
             {/* DESCRIPTION SECTION */}
