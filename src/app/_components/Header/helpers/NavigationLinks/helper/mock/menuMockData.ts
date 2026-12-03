@@ -49,6 +49,6 @@ export const MENU_ITEMS_MOCK: MenuItem[] = [
   },
   {
     title: "faq",
-    href: "#faq",
+    href: "/#faq",
   },
 ];

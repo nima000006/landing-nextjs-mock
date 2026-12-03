@@ -3,6 +3,8 @@ import Image from "next/image";
 
 const GeneralNeedHelp = async () => {
   const t = await getTranslations();
+  if (!process.env.NEXT_PUBLIC_API_URL) return null;
+
   return (
     <div className="mx-auto mb-8 flex max-w-[80%] flex-col gap-2 rounded-lg bg-blue-50 p-2 md:flex-row md:justify-between md:gap-4 md:p-4">
       {/* Headset logo */}

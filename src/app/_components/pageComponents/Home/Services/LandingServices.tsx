@@ -34,8 +34,7 @@ const LandingServices = () => {
       description: t("access_to_a_variety_of_student_insurance_with_special_conditions"),
       icon: <InsuranceIcon />,
       color: "green",
-      linkTo: "",
-      // linkTo: "insurance",
+      linkTo: "insurances",
     },
     {
       id: 2,
@@ -65,8 +64,7 @@ const LandingServices = () => {
       ),
       icon: <DigitalIdentityIcon />,
       color: "blue",
-      linkTo: "",
-      // linkTo: "id-card",
+      linkTo: "id-card",
     },
     // {
     //   id: 5,

@@ -5,6 +5,10 @@ import { apiCacheRevalidateSeconds } from "@/configs/consts";
 export async function getMobileVersionInfo(
   locale: string = "fa"
 ): Promise<MobileVersionResponse> {
+  if (!process.env.NEXT_PUBLIC_API_URL) {
+    return { status: 200, msg: "Portfolio demo", data: [] };
+  }
+
   try {
     return await httpPost<MobileVersionResponse>(
       "/app-version/api/V1/version/ManagerMobileVersion",

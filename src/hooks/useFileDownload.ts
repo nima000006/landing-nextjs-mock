@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { notification } from "antd";
 
@@ -72,6 +73,7 @@ interface UseFileDownloadReturn {
 export const useFileDownload = (): UseFileDownloadReturn => {
   const [isDownloading, setIsDownloading] = useState(false);
   const t = useTranslations();
+  const router = useRouter();
 
   const downloadFile = async ({
     fileUrl,
@@ -82,6 +84,11 @@ export const useFileDownload = (): UseFileDownloadReturn => {
     errorDescription,
     openInNewTab = false,
   }: DownloadOptions) => {
+    if (!process.env.NEXT_PUBLIC_API_URL) {
+      router.push("/demo-app");
+      return;
+    }
+
     setIsDownloading(true);
 
     try {
@@ -128,6 +135,11 @@ export const useFileDownload = (): UseFileDownloadReturn => {
     errorDescription,
     openInNewTab = true,
   }: OpenUrlOptions) => {
+    if (!process.env.NEXT_PUBLIC_API_URL) {
+      router.push("/demo-app");
+      return;
+    }
+
     setIsDownloading(true);
 
     try {

@@ -28,31 +28,6 @@ const LandingFrequentlyQuestions = async () => {
       label: t("landing_faq_four_title"),
       children: <p className="accordion-text">{t("landing_faq_four_subtitle")}</p>,
     },
-    {
-      key: "5",
-      label: t("landing_faq_five_title"),
-      children: <p className="accordion-text">{t("landing_faq_five_subtitle")}</p>,
-    },
-    {
-      key: "6",
-      label: t("landing_faq_six_title"),
-      children: <p className="accordion-text">{t("landing_faq_six_subtitle")}</p>,
-    },
-    {
-      key: "7",
-      label: t("landing_faq_seven_title"),
-      children: <p className="accordion-text">{t("landing_faq_seven_subtitle")}</p>,
-    },
-    {
-      key: "8",
-      label: t("landing_faq_eight_title"),
-      children: <p className="accordion-text">{t("landing_faq_eight_subtitle")}</p>,
-    },
-    {
-      key: "9",
-      label: t("landing_faq_nine_title"),
-      children: <p className="accordion-text">{t("landing_faq_nine_subtitle")}</p>,
-    },
   ];
 
   return (

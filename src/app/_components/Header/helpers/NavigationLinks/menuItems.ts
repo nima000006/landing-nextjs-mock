@@ -50,6 +50,6 @@ export const menuItems: {
   // },
   {
     title: "faq",
-    href: "#faq",
+    href: "/#faq",
   },
 ];

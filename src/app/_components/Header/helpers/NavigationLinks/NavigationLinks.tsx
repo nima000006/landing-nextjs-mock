@@ -10,19 +10,10 @@ const NavigationLinks = ({ locale }: { locale: string }) => {
   const t = useTranslations("");
   const pathName = usePathname();
 
-  const handleHashClick = (hash: string) => (e: React.MouseEvent) => {
-    e.preventDefault();
-    document
-      .getElementById(hash.slice(1))
-      ?.scrollIntoView({ behavior: "smooth", block: "start" });
-    window.history.replaceState(null, "", hash);
-  };
-
   return (
     <div className="navigation-links-container hidden items-center gap-4 md:flex">
       {menuItems?.map((item) => {
         const isActive = pathName === item?.href;
-        const isHashLink = item.href.startsWith("#");
 
         if ("children" in item) {
           return (
@@ -51,19 +42,6 @@ const NavigationLinks = ({ locale }: { locale: string }) => {
               </div>
             </TailwindDropdown>
           );
-        }
-
-        if (isHashLink) {
-          const anchorTagElement = (
-            <a
-              href={item.href}
-              onClick={handleHashClick(item.href)}
-              className="dropdown-trigger-text !text-text-100 hover:text-primary dark:text-text-50 dark:hover:text-primary transition-colors"
-            >
-              {t(item.title)}
-            </a>
-          );
-          return <span key={item.href}>{anchorTagElement}</span>;
         }
 
         return (
