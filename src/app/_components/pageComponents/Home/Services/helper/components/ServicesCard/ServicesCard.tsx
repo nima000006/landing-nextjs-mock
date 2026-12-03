@@ -51,13 +51,13 @@ const ServicesCard = ({
           {description}
         </h3>
       </div>
-      <Link href={link ? `/our-services/${link}` : ""}>
+      {link && <Link href={`/our-services/${link}`} aria-label={title}>
         <SlArrowLeftCircle
           size={24}
           color="#D9D9D9"
           className="cursor-pointer ltr:rotate-180"
         />
-      </Link>
+      </Link>}
     </div>
   );
 };
